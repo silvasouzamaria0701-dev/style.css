@@ -1,0 +1,90 @@
+  body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #0f3460;
+}
+
+h1 {
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+.sobre {
+  background: #533483;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* FLEXBOX */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* FLASHCARD */
+.card {
+  width: 200px;
+  height: 120px;
+  perspective: 1000px;
+}
+
+.card-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.front, .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #e94560;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  backface-visibility: hidden;
+  padding: 10px;
+  text-align: center;
+}
+
+.back {
+  background: #0f3460;
+  transform: rotateY(180deg);
+}
+
+/* LISTA */
+ul {
+  background: #533483;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #0f3460;
+}
